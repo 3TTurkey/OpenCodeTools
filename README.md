@@ -1,0 +1,2 @@
+# OpenCodeTools
+快速修改各个Agent和Category使用的大模型
